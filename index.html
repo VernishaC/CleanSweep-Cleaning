@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clean Sweep Cleaning — Smyrna, TN</title>
+  <meta name="description" content="Clean Sweep Cleaning — Residential & Commercial cleaning serving Smyrna & Middle Tennessee." />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --turquoise-200: #6ed7e8;
+      --turquoise-400: #3cd3ad;
+      --purple-400: #8a2fa4;
+      --purple-600: #6f2ea1;
+      --deep: #033b46;
+      --muted: #5a6368;
+      --card-shadow: 0 10px 30px rgba(6,10,15,0.08);
+      --glow-shadow: 0 10px 40px rgba(138,47,164,0.12);
+      --radius: 14px;
+      --max-width: 1100px;
+    }
+
+    /* Base resets */
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:"Work Sans",system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      color:var(--deep);
+      background:
+        radial-gradient(1200px 400px at -10% 10%, rgba(60,211,173,0.08), transparent 12%),
+        radial-gradient(1000px 360px at 110% 90%, rgba(138,47,164,0.06), transparent 12%),
+        linear-gradient(180deg, #fbfeff 0%, #f7fcfd 100%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      display:flex;
+      justify-content:center;
+    }
+    .container { width:100%; max-width:var(--max-width); padding:28px 24px }
+
+    /* NAV */
+    .nav {
+      position:sticky;
+      top:18px;
+      z-index:60;
+      display:flex;
+      gap:18px;
+      align-items:center;
+      justify-content:space-between;
+      padding:12px;
+      border-radius:16px;
+      background: linear-gradient(90deg, rgba(255,255,255,0.55), rgba(255,255,255,0.35));
+      box-shadow: 0 6px 20px rgba(10,12,15,0.04);
+      backdrop-filter: blur(8px);
+      margin-bottom:22px;
+    }
+    .brand { display:flex; gap:12px; align-items:center }
+    .brand img{height:46px; width:46px; object-fit:cover; border-radius:10px; box-shadow: 0 4px 18px rgba(6,10,15,0.06)}
+    .brand h1{margin:0; font-size:16px; letter-spacing:1px; color:var(--deep); font-weight:800}
+
+    .nav-links { display:flex; gap:12px; align-items:center }
+    .nav-links a{
+      color:var(--deep);
+      text-decoration:none;
+      font-weight:600;
+      padding:8px 12px;
+      border-radius:10px;
+      transition: all .18s ease;
+    }
+    .nav-links a:hover{ transform:translateY(-3px); color:var(--purple-600) }
+
+    .nav-cta {
+      padding:8px 12px;
+      border-radius:10px;
+      font-weight:700;
+      border: none;
+      cursor:pointer;
+      background: linear-gradient(90deg, var(--turquoise-400), var(--purple-600));
+      color:white;
+      box-shadow: var(--glow-shadow);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+
+    /* HERO */
+    .hero {
+      display:grid;
+      grid-template-columns: 1fr 420px;
+      gap:34px;
+      align-items:center;
+      padding:34px;
+      border-radius:18px;
+      background: linear-gradient(180deg, rgba(110,215,232,0.04), rgba(138,47,164,0.02));
+      box-shadow: var(--card-shadow);
+    }
+
+    .hero-left h2{
+      margin:0 0 12px 0;
+      font-size:36px;
+      line-height:1.05;
+      color:var(--deep);
+      font-weight:800;
+    }
+    .hero-left p.lead{
+      margin:0 0 20px 0;
+      color:var(--muted);
+      font-size:18px;
+      max-width:60ch;
+    }
+
+    /* Shimmer Button */
+    .shimmer-btn {
+      position: relative;
+      overflow: hidden;
+      padding:12px 22px;
+      font-size:16px;
+      font-weight:800;
+      color: white;
+      border: none;
+      border-radius:12px;
+      background: linear-gradient(90deg, var(--turquoise-400), var(--purple-400));
+      cursor: pointer;
+      transition: transform .28s cubic-bezier(.2,.9,.3,1), box-shadow .28s ease;
+      box-shadow: 0 12px 30px rgba(81, 32, 110, 0.12);
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      text-align:center;
+    }
+    .shimmer-btn::before {
+      content: "";
+      position: absolute;
+      top: -10%;
+      left: -160%;
+      width: 40%;
+      height: 120%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.7), transparent);
+      transform: skewX(-22deg);
+      filter: blur(6px);
+      opacity: 0.9;
+      animation: shimmer 2.1s infinite linear;
+      pointer-events:none;
+    }
+    @keyframes shimmer { from { left:-160%; } to { left:160%; } }
+    .shimmer-btn:hover { transform: translateY(-6px) scale(1.02); box-shadow: 0 18px 48px rgba(81, 32, 110, 0.18) }
+
+    /* Ghost button */
+    .ghost-btn {
+      padding:10px 16px;
+      border-radius:12px;
+      border:1px solid rgba(10,10,10,0.06);
+      background:transparent;
+      font-weight:700;
+      color:var(--deep);
+      cursor:pointer;
+      text-decoration:none;
+      display:inline-block;
+    }
+    .ghost-btn:hover { transform:translateY(-4px); box-shadow: 0 10px 30px rgba(6,10,15,0.06) }
+
+    /* HERO RIGHT */
+    .hero-card {
+      border-radius:16px;
+      padding:18px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.85));
+      box-shadow: 0 14px 40px rgba(6,10,15,0.06);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:260px;
+    }
+    .hero-card img{ max-width:100%; border-radius:12px; box-shadow: 0 8px 30px rgba(6,10,15,0.06) }
+
+    /* SECTIONS */
+    section.section {
+      margin-top:26px;
+      padding:28px;
+      border-radius:14px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,255,255,0.96));
+      box-shadow: var(--card-shadow);
+    }
+    .grid-3{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px }
+    .grid-2{ display:grid; grid-template-columns:repeat(2,1fr); gap:18px }
+    .card { border-radius:12px; padding:18px; background: linear-gradient(180deg, rgba(250,250,251,1), rgba(246,249,250,1)); box-shadow: 0 8px 26px rgba(6,10,15,0.04); min-height:120px }
+    .card h3{ margin:0 0 8px 0; color:var(--purple-600); font-weight:800 }
+    .card p{ margin:0; color:var(--muted) }
+
+    /* Price card */
+    .price { background: linear-gradient(180deg, rgba(255,255,255,1), rgba(250,251,252,1)); border-radius:12px; padding:16px; box-shadow: 0 8px 26px rgba(6,10,15,0.04); border: 2px solid transparent; position:relative; overflow:hidden; }
+    .price::after { content:""; position:absolute; inset: -2px; border-radius:14px; padding:2px; background: linear-gradient(90deg, rgba(60,211,173,0.14), rgba(138,47,164,0.12)); z-index:-1; }
+    .price h4{ margin:0 0 6px 0; color:var(--deep); font-weight:800 }
+
+    /* Contact */
+    .contact-grid { display:grid; grid-template-columns:1fr 360px; gap:20px; align-items:start; }
+    .contact-card { padding:20px; border-radius:12px; background: linear-gradient(180deg, rgba(255,255,255,1), rgba(255,255,255,0.98)); box-shadow: var(--card-shadow); }
+    .contact-card.center { text-align:center }
+    .contact-card a { display:block; text-decoration:none; font-weight:800; padding:12px 14px; border-radius:12px; margin-bottom:12px; text-align:center; }
+    .tel { background: linear-gradient(90deg, var(--turquoise-200), #29c1a0); color:#04323a }
+    .mail { background: linear-gradient(90deg, var(--purple-400), var(--purple-600)); color:white }
+
+    footer { margin-top:28px; text-align:center; color:var(--muted); font-weight:600; opacity:0.9 }
+
+    /* Responsive */
+    @media (max-width:1100px){ .hero{ grid-template-columns: 1fr } .grid-3{ grid-template-columns: repeat(2,1fr) } .contact-grid{ grid-template-columns:1fr } }
+    @media (max-width:680px){ .grid-3{ grid-template-columns:1fr } .nav { flex-direction:column; gap:12px; align-items:flex-start } .nav-links { display:none } .hero-left h2 { font-size:28px } .hero-card{ min-height:180px } }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- NAV -->
+    <nav class="nav">
+      <div class="brand">
+        <img src="clean sweep cleaning.jpg" alt="Logo">
+        <h1>CLEAN SWEEP CLEANING</h1>
+      </div>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="nav-cta" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Contact</button>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-left">
+        <h2>We Make Homes & Businesses Shine — Premium Cleaning in Middle Tennessee</h2>
+        <p class="lead">Reliable, insured, and detail-oriented cleaning services for Smyrna and surrounding areas. Flexible scheduling for weekly, bi-weekly, one-time, and deep cleans.</p>
+
+        <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin-top:10px;">
+          <button class="shimmer-btn" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})"><span>✨</span> Get in Touch</button>
+          <a class="ghost-btn" href="tel:+16152032755">📞 Call (615) 203-2755</a>
+        </div>
+
+        <p class="small muted" style="margin-top:14px">Available weekdays & weekends by appointment. Insured & background-checked team members.</p>
+      </div>
+
+      <aside class="hero-card">
+        <img src="clientpic.jpg" alt="Cleaning illustration / team photo">
+      </aside>
+    </header>
+
+    <!-- SERVICES, PRICING, ABOUT, TESTIMONIALS omitted for brevity (use previous code) -->
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <h3 style="color:var(--deep)">Contact Us</h3>
+      <p class="muted small">Reach out anytime — we’re happy to help!</p>
+
+      <div class="contact-grid" style="margin-top:16px;">
+        <!-- Buttons Card -->
+        <div class="contact-card center">
+          <h4 style="margin-top:0; color:var(--purple-600)">Get in Touch</h4>
+          <p class="muted small">Choose your preferred contact method:</p>
+
+          <a class="shimmer-btn tel" href="tel:+16152032755">📞 Call (615) 203-2755</a>
+          <a class="shimmer-btn mail" href="mailto:CleanSweepsCleaningTN@gmail.com">✉️ Email Us</a>
+          <button class="shimmer-btn" style="width:100%; margin-top:8px;" onclick="location.href='mailto:CleanSweepsCleaningTN@gmail.com?subject=Service%20Inquiry'">Request Quote</button>
+        </div>
+
+        <!-- Sidebar with QR -->
+        <aside style="display:flex; flex-direction:column; gap:12px;">
+          <div class="contact-card center">
+            <strong>Follow us</strong>
+            <div style="display:flex; gap:10px; margin-top:8px">
+              <a class="icon" href="#" title="Facebook">📘</a>
+              <a class="icon" href="#" title="Instagram">📸</a>
+              <a class="icon" href="#" title="TikTok">🎵</a>
+            </div>
+          </div>
+
+          <div class="contact-card center">
+            <strong>QR / Business Card</strong>
+            <img id="qr-card" src="2.png" alt="Business Card QR" style="max-width:200px; border-radius:8px; margin-top:8px; cursor:pointer;">
+            <p class="small muted">Click to enlarge</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="qr-modal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.75); justify-content:center; align-items:center; z-index:2000;">
+      <span id="qr-close" style="position:absolute; top:24px; right:28px; font-size:28px; color:white; cursor:pointer;">&times;</span>
+      <img id="qr-large" src="2.png" alt="Business card enlarged" style="max-width:90%; max-height:90%; border-radius:12px; box-shadow:0 14px 40px rgba(0,0,0,0.4);">
+    </div>
+
+    <footer>
+      <div style="font-weight:700">Clean Sweep Cleaning — Smyrna, TN</div>
+      <p class="muted small" style="margin-top:6px">© 2025 Clean Sweep Cleaning. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    // QR / Business Card Lightbox
+    const qr = document.getElementById('qr-card');
+    const modal = document.getElementById('qr-modal');
+    const close = document.getElementById('qr-close');
+
+    qr.onclick = () => { modal.style.display = 'flex'; }
+    close.onclick = () => { modal.style.display = 'none'; }
+    modal.onclick = (e) => { if(e.target === modal) modal.style.display='none'; }
+  </script>
+</body>
+</html>
